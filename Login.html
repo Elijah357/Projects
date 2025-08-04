@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="main-wrapper">
+        <!-- Image Container -->
+        <div class="image-container">
+            <div class="image-content">
+                <img src="images/yeah.jpg" alt="Modern workspace">
+                <div class="image-text">
+                    <h2>One Tap to Everything You Need</h2>
+                    <p>Experience seamless access to everything you desire, curated with care.</p>
+                </div>
+            </div>
+        </div>
+       
+        <!-- Form Section -->
+        <div class="form-section">
+            <!-- Brand Logo at the top -->
+            <div class="brand-logo">PicPoint</div>
+           
+            <!-- Form Container -->
+            <div class="form-container">
+                <h1 class="auth-title">Sign Up</h1>
+                <p class="subtitle auth-subtitle">Sign up to unlock your personalized experience.</p>
+                <form id="authForm">
+                    <div class="form-group name-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" placeholder="Enter your full name" required>
+                    </div>
+                   
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" placeholder="Enter your email address" required>
+                    </div>
+                   
+                    <div class="form-group">
+                        <label for="password">Password *</label>
+                        <input type="password" id="password" placeholder="Enter password" required>
+                    </div>
+                   
+                    <div class="form-group confirm-password-group">
+                        <label for="confirmPassword">Confirm Password *</label>
+                        <input type="password" id="confirmPassword" placeholder="Enter password" required>
+                    </div>
+                   
+                    <div class="checkbox-group terms-group">
+                        <input type="checkbox" id="terms" required>
+                        <label for="terms">I agree to the Terms & Conditions and Privacy Policy</label>
+                    </div>
+                   
+                    <button type="submit" class="btn submit-button">Get Started</button>
+                   
+                    <button type="button" class="btn-google">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg"
+                            alt="Google logo"
+                            onerror="this.src='https://www.google.com/images/branding/googleg/1x/googleg_standard_color_128dp.png'">
+                            <span class="google-btn-text">Sign Up with Google</span>
+                    </button>
+                </form>
+            </div>
+           
+            <!-- "Already have an account" below the form -->
+            <p id="login-link">Already have an account? <a href="#" id="toggleAuthMode">Sign In</a></p>
+        </div>
+       
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>

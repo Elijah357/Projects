@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Upload</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="fileupload.css">
+</head>
+<body>
+    <div class="main-wrapper">
+        <div class="image-content" id="imagePreview">
+            <img src="images/yeah.jpg" alt="" id="dynamicImage">
+            <h2 class="text" id="text">Yeah lets go</h2>
+        </div>
+            
+
+    <div class="form-section">
+        <div class="Brand">PicPoint</div>
+
+        <div class="form-container">
+            <h1 class="title">Sign in</h1>
+            <p class="subtitle">Welcome Back! Please sign in to continue</p>
+
+
+            <form action="form" novalidate>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" placeholder="Enter your email address" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password *</label>
+                    <input type="password" id="password" placeholder="Enter password" required>
+                </div>
+
+                <button type="submit" class="btn">Sign In</button>
+
+                <button type="button" class="btn-google">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" alt="Google Logo" onerror="this.src='https://www.google.com/images/branding/googleg/1x/googleg_standard_color_128dp.png'">
+                    Sign in with Google
+                </button>
+            </form>
+
+            
+
+        </div>
+    </div>
+    </div>
+
+    <script src="fileupload.js"></script>
+</body>
+</html>

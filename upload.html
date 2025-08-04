@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upload | PicPoint</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="fileupload.css">
+</head>
+<body>
+  <div class="upload-wrapper">
+    <div class="upload-box">
+      <h1>Upload Your Image</h1>
+      
+      <div id="uploadStatus"></div>
+      
+      <!-- File Input (Hidden) -->
+      <input type="file" id="fileInput" accept="image/*" hidden>
+      
+      <!-- Custom Upload Button -->
+      <label for="fileInput" class="file-label">
+        <i class="fas fa-cloud-upload-alt"></i>
+        <span>Choose an Image</span>
+      </label>
+      
+      <!-- Preview Container -->
+      <div id="imagePreview" class="preview-container"></div>
+      
+      <button id="submitBtn" class="btn">Submit</button>
+    </div>
+  </div>
+  
+  <script src="fileupload.js"></script>
+</body>
+</html>
